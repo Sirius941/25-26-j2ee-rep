@@ -1,0 +1,9 @@
+Homework_2:
+从gitee:
+https://gitee.com/workingspace/25-26-j2ee-rep.git
+拉取项目，并完成chpt_01_spring_ioc中homework_2模块的要求：
+
+（1）按要求编写Computer, Screen, CPU等类，其中Computer包含Screen和CPU属性，同时包含启动方法startup(),
+（2）补充完善applicationContext.xml，用以完成Computer对象的组装。
+（3）编写测试类：
+    测试 computer对象的非空性
