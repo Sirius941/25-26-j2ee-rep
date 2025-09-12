@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+    <!-- ioc 容器的配置 -->
+    <!-- 配置 Teacher bean, Course bean, TeachingService bean -->
+    <!-- 配置 Teacher bean -->
+    <bean id="teacher" class="com.fjnu.teaching.Teacher">
+        <property name="name" value="张三"/>
+        <property name="id" value="t001"/>
+    </bean>
+    <!-- 配置 Course bean -->
+    <bean id="course" class="com.fjnu.teaching.Course">
+        <property name="name" value="Java"/>
+        <property name="id" value="c001"/>
+    </bean>
+    <bean id = "teachingDao" class="com.fjnu.teaching.TeachingDao"/>
+
+    <!-- 配置 TeachingService bean -->
+    <bean id="teachingService" class="com.fjnu.teaching.TeachingService">
+        <!--  注入或装配依赖关系  -->
+        <constructor-arg name="teachingDao" ref="teachingDao"/>
+    </bean>
+
+</beans>
