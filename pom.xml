@@ -11,7 +11,6 @@
     <modules>
         <module>chpt_00_env_demo</module>
         <module>chpt_01_spring_ioc</module>
-        <module>before_class</module>
     </modules>
 
     <properties>

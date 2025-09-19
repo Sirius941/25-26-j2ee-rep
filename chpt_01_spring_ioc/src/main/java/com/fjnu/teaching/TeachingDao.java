@@ -3,13 +3,20 @@ package com.fjnu.teaching;
 
 import org.apache.commons.logging.Log;
 import org.apache.commons.logging.LogFactory;
+import org.springframework.stereotype.Component;
+import org.springframework.stereotype.Repository;
 
 /**
  * @desc:
  * @author: Ping
  * @date: 2025/9/12 9:10
+ *
+ * Dao:   Data access object :  intraction with DB, crud:
+ *        Service
+ * @Repository : @Component and DB access semantics.
+ *
  */
-
+@Repository
 public class TeachingDao {
     Log log = LogFactory.getLog(TeachingDao.class);
 
@@ -21,5 +28,13 @@ public class TeachingDao {
         log.info("insert a teaching record");
         return 0 ;
     }
+
+    public int delete(Teacher teacher, Course course) {
+        /**
+         * todo: log  删除 teaching 关于 teacher and course.
+         */
+        return 0 ;
+    }
+
 
 }

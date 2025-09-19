@@ -7,4 +7,5 @@ package com.fjnu.teaching;
  */
 
 public class Teaching {
+
 }

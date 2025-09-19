@@ -1,6 +1,7 @@
 package com.fjnu.teaching;
 
 import lombok.Data;
+import org.springframework.stereotype.Component;
 
 /**
  * @desc:
@@ -12,6 +13,7 @@ import lombok.Data;
  * @Data  :
  *   setter, getter, hashcode, toString, noargConstructor
  */
+@Component
 @Data
 public class Course {
 
