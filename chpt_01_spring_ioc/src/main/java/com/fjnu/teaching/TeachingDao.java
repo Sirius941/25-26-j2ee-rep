@@ -3,8 +3,11 @@ package com.fjnu.teaching;
 
 import org.apache.commons.logging.Log;
 import org.apache.commons.logging.LogFactory;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Component;
 import org.springframework.stereotype.Repository;
+
+import java.sql.Connection;
 
 /**
  * @desc:
@@ -18,6 +21,10 @@ import org.springframework.stereotype.Repository;
  */
 @Repository
 public class TeachingDao {
+
+    @Autowired
+    private Connection conn ;
+
     Log log = LogFactory.getLog(TeachingDao.class);
 
     public int insert(Teacher teacher, Course course) {
