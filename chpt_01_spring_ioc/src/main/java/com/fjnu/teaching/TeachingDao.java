@@ -22,7 +22,7 @@ import java.sql.Connection;
 @Repository
 public class TeachingDao {
 
-    @Autowired
+//    @Autowired
     private Connection conn ;
 
     Log log = LogFactory.getLog(TeachingDao.class);

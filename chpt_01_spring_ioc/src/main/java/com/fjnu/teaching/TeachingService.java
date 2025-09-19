@@ -4,6 +4,7 @@ import lombok.Data;
 import org.apache.commons.logging.Log;
 import org.apache.commons.logging.LogFactory;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.stereotype.Component;
 import org.springframework.stereotype.Service;
 
@@ -11,14 +12,22 @@ import org.springframework.stereotype.Service;
  * @desc:
  * @author: Ping
  * @date: 2025/9/12 9:10
+ *
+ * @Service： 业务层
+ *
+ *
  */
+
+
+
 
 @Service
 public class TeachingService {
     Log log = LogFactory.getLog(TeachingService.class);
     /**
-     * @Autowried :   automatically find a TeachingDao type bean. ;
+     * @Autowried :   automatically find a TeachingDao type bean and assemble it: ref. ;
      */
+
     @Autowired
     private TeachingDao teachingDao ;
 
