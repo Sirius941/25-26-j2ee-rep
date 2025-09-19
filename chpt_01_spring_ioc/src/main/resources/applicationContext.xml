@@ -3,17 +3,35 @@
        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
        xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
     <!-- ioc 容器的配置 -->
+    <!-- bean defintion -->
     <!-- 配置 Teacher bean, Course bean, TeachingService bean -->
-    <!-- 配置 Teacher bean -->
-    <bean id="teacher" class="com.fjnu.teaching.Teacher">
+    <!-- 配置 Teacher bean:
+              通过无参构造方法来创建对象，并放置在容器中管理 -->
+    <bean id="teacher_0" class="com.fjnu.teaching.Teacher"
+          scope="prototype">
+        <!--方式1: no args contructor and setters -->
+        <property name="id" value="1"/>
         <property name="name" value="张三"/>
-        <property name="id" value="t001"/>
+    </bean>
+
+    <bean id="teacher_1" class="com.fjnu.teaching.Teacher">
+        <!-- 方式2:通过 有参构造方法来创建对象bean -->
+        <constructor-arg name="id" value="2"/>
+        <constructor-arg name="name" value="李四"/>
+    </bean>
+
+    <bean id="teacher_2" class="com.fjnu.teaching.Teacher"
+          factory-method="getTeacher">
+        <!-- 方式3：通过静态工厂方法来初始化对象 -->
+
     </bean>
     <!-- 配置 Course bean -->
     <bean id="course" class="com.fjnu.teaching.Course">
         <property name="name" value="Java"/>
         <property name="id" value="c001"/>
     </bean>
+
+
     <bean id = "teachingDao" class="com.fjnu.teaching.TeachingDao"/>
 
     <!-- 配置 TeachingService bean -->
